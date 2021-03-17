@@ -26,10 +26,11 @@ POST
   message: String,
   class: String,
 }
+```
 
 - status : `OK` or `NG`
 - message : `success` or `error message`
-- class : 推論されたテキスト（今回は"1"~"9"）
+- class : 推論されたテキスト（今回は`1~9`）
 
 #### curl example
 
